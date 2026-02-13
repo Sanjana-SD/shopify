@@ -1,0 +1,300 @@
+/* Premium Product Page Styles - v2 */
+
+/* --- LAYOUT & SPACING --- */
+.product-page-container {
+    padding-top: var(--spacing-lg);
+    padding-bottom: var(--spacing-xxl);
+}
+
+.product-grid {
+    display: grid;
+    gap: var(--spacing-xl);
+}
+
+@media (min-width: 990px) {
+    .product-grid {
+        grid-template-columns: 1.2fr 1fr;
+        /* Gallery : Info */
+        gap: var(--spacing-xxl);
+        align-items: start;
+    }
+}
+
+/* --- 1. GALLERY (Swipeable on Mobile) --- */
+.product-gallery {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    background: #fff;
+    gap: var(--spacing-sm);
+    padding-bottom: var(--spacing-md);
+    /* Hide scrollbar */
+    scrollbar-width: none;
+}
+
+.product-gallery::-webkit-scrollbar {
+    display: none;
+}
+
+.gallery-item {
+    flex: 0 0 85%;
+    /* Shows part of next image to encourage swipe */
+    scroll-snap-align: center;
+    aspect-ratio: 1/1;
+    background: var(--color-surface-secondary);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    position: relative;
+}
+
+@media (min-width: 990px) {
+    .product-gallery {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: var(--spacing-md);
+        overflow: visible;
+    }
+
+    .gallery-item {
+        flex: none;
+        width: auto;
+        aspect-ratio: 1/1;
+    }
+
+    .gallery-item.main {
+        grid-column: span 2;
+    }
+}
+
+.gallery-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text-subdued);
+    font-weight: 500;
+    text-align: center;
+    background-size: cover;
+    position: relative;
+}
+
+.gallery-label {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius-pill);
+    font-size: 1.2rem;
+    margin-top: 1rem;
+}
+
+
+/* --- 2. BUY BOX HIERARCHY --- */
+.product-info-col {
+    padding: 0 var(--spacing-sm);
+}
+
+/* Group 1: Identity */
+.product-identity {
+    margin-bottom: var(--spacing-md);
+    border-bottom: 1px solid var(--color-border);
+    padding-bottom: var(--spacing-md);
+}
+
+.product-title {
+    font-size: 3.2rem;
+    line-height: 1.1;
+    margin-bottom: 0.5rem;
+}
+
+.rating-row {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Group 2: Price */
+.product-price-block {
+    margin-bottom: var(--spacing-lg);
+}
+
+.current-price {
+    font-size: 3.2rem;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.trust-line {
+    font-size: 1.4rem;
+    color: var(--color-success);
+    margin-top: 0.5rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* Group 3: Benefits Preview */
+.benefits-preview {
+    margin-bottom: var(--spacing-lg);
+    padding: var(--spacing-md);
+    background: var(--color-surface-secondary);
+    border-radius: var(--radius-md);
+}
+
+.benefits-title {
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+.benefits-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.benefit-mini {
+    text-align: center;
+    font-size: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* Group 4: Action */
+.purchase-area {
+    margin-top: var(--spacing-lg);
+    padding-top: var(--spacing-md);
+}
+
+.btn-atc-large {
+    width: 100%;
+    padding: 1.8rem;
+    font-size: 1.8rem;
+    background: var(--color-primary);
+    color: white;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    box-shadow: var(--shadow-md);
+    transition: transform 0.2s;
+}
+
+.btn-atc-large:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+}
+
+.trust-microcopy {
+    margin-top: var(--spacing-md);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 1.3rem;
+    color: #555;
+    align-items: center;
+}
+
+.check-item::before {
+    content: '✔';
+    color: var(--color-success);
+    margin-right: 0.5rem;
+    font-weight: bold;
+}
+
+
+/* --- 3. SECTIONS RHYTHM --- */
+.featured-section {
+    padding: 6rem 0;
+}
+
+.bg-white {
+    background: #ffffff;
+}
+
+.bg-cream {
+    background: #FAF9F6;
+}
+
+.bg-green-tint {
+    background: #f0f7f4;
+}
+
+.bg-gray-light {
+    background: #f9f9f9;
+}
+
+.section-heading-center {
+    text-align: center;
+    margin-bottom: 4rem;
+    font-size: 2.8rem;
+}
+
+
+/* --- 4. ICON GRID (Developmental Focus) --- */
+.dev-focus-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+@media (min-width: 768px) {
+    .dev-focus-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.dev-card {
+    background: white;
+    padding: 2rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* Centered Icon */
+    text-align: center;
+}
+
+.dev-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.dev-title {
+    font-weight: 700;
+    font-size: 1.6rem;
+    color: var(--color-primary);
+    margin-bottom: 0.5rem;
+}
+
+.dev-desc {
+    font-size: 1.4rem;
+    color: #666;
+}
+
+
+/* --- 5. MOBILE STICKY BAR --- */
+.sticky-bar-mobile {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: 1.5rem;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1);
+    z-index: 900;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #eee;
+}
+
+@media (min-width: 990px) {
+    .sticky-bar-mobile {
+        display: none;
+    }
+}

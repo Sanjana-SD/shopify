@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frequently Asked Questions | Heart & Bloom</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+    <link rel="stylesheet" href="assets/css/product.css"> <!-- Reusing Accordion Styles -->
+    <style>
+        .faq-container {
+            max-width: 800px;
+            margin: var(--spacing-xl) auto;
+            min-height: 60vh;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">Heart & Bloom.</a>
+            <nav class="nav-desktop">
+                <a href="collection.html">Shop All Kits</a>
+                <a href="about.html">Our Mission</a>
+                <a href="product.html">How It Works</a>
+                <a href="faq.html" style="color: var(--color-primary);">FAQ</a>
+            </nav>
+            <div style="display: flex; gap: 2rem; align-items: center;">
+                <a href="#" aria-label="Search">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="M21 21l-4.35-4.35" />
+                    </svg>
+                </a>
+                <a href="#" aria-label="Cart" class="cart-icon-wrapper">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <path d="M16 10a4 4 0 01-8 0" />
+                    </svg>
+                    <div class="cart-count-bubble">0</div>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container faq-container">
+        <h1 class="text-center mb-lg">Frequently Asked Questions</h1>
+
+        <div class="accordion">
+            <div class="accordion-item">
+                <button class="accordion-header">Shipping Timeline <span class="icon-plus">+</span></button>
+                <div class="accordion-content">
+                    <p>We ship all orders within 24 hours. Delivery typically takes 3-5 business days across India.</p>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <button class="accordion-header">Returns Policy <span class="icon-plus">+</span></button>
+                <div class="accordion-content">
+                    <p>We offer a hassle-free 30-day return policy for unused kits in original packaging.</p>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <button class="accordion-header">Is COD available? <span class="icon-plus">+</span></button>
+                <div class="accordion-content">
+                    <p>Yes, Cash on Delivery is available for all serviceable pin codes.</p>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <button class="accordion-header">How do I choose the right age? <span
+                        class="icon-plus">+</span></button>
+                <div class="accordion-content">
+                    <p>Select the kit that matches your child's current age. Our kits are designed to be developmentally
+                        appropriate for that specific window.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container text-center">
+            <p>&copy; 2026 Heart & Bloom</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/global.js"></script>
+</body>
+
+</html>

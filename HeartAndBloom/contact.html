@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Heart & Bloom</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+    <style>
+        .contact-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            max-width: 600px;
+            margin: 4rem auto;
+            min-height: 60vh;
+        }
+
+        .form-group {
+            margin-bottom: 3rem;
+            text-align: left;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            font-size: 1.4rem;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 1.4rem;
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-sm);
+            font-family: inherit;
+            font-size: 1.6rem;
+            background: #fff;
+        }
+
+        input:focus,
+        textarea:focus {
+            border-color: var(--color-accent);
+            outline: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">Heart & Bloom.</a>
+            <nav class="nav-desktop">
+                <a href="collection.html">Shop All Kits</a>
+                <a href="about.html">Our Mission</a>
+                <a href="product.html">How It Works</a>
+                <a href="faq.html">FAQ</a>
+            </nav>
+            <div style="display: flex; gap: 2rem; align-items: center;">
+                <a href="#" aria-label="Search">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="M21 21l-4.35-4.35" />
+                    </svg>
+                </a>
+                <a href="#" aria-label="Cart" class="cart-icon-wrapper">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <path d="M16 10a4 4 0 01-8 0" />
+                    </svg>
+                    <div class="cart-count-bubble">0</div>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1 class="text-center" style="margin-top: 4rem;">Get in Touch</h1>
+        <p class="text-center mb-lg">We are here to support you on your parenting journey.</p>
+
+        <div class="contact-wrapper">
+            <div
+                style="background: var(--color-surface-secondary); padding: 2rem; border-radius: var(--radius-md); text-align: center; border: 1px solid var(--color-border);">
+                <h3>Email Us</h3>
+                <p style="color: var(--color-accent); font-weight: 600; font-size: 1.8rem;">support@heartandbloom.in</p>
+            </div>
+
+            <form>
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" placeholder="Your Name">
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="Your Email">
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea rows="5" placeholder="How can we help?"></textarea>
+                </div>
+                <button class="btn btn-primary" style="width: 100%;">Send Message</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container text-center">
+            <p>&copy; 2026 Heart & Bloom</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/global.js"></script>
+</body>
+
+</html>
